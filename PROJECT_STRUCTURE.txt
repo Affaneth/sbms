@@ -1,0 +1,18 @@
+slot-booking-management-system/
+├── backend/
+│   ├── src/
+│   │   ├── config/database.js
+│   │   ├── middleware/auth.js
+│   │   ├── routes/{auth,slots,bookings}.js
+│   │   ├── seedManager.js
+│   │   └── server.js
+│   ├── .env.example
+│   └── package.json
+├── frontend/
+│   ├── src/{api.js,App.jsx,main.jsx,styles.css}
+│   ├── .env.example
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+├── README.md
+└── .gitignore
