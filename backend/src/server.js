@@ -11,6 +11,11 @@ const bookingRoutes = require('./routes/bookings');
 require('./config/database');
 
 const app = express();
+app.get("/", (req, res) => {
+  res.json({
+    message: "Slot Booking Management System API is running!"
+  });
+});
 const corsOptions = {
   origin: function (origin, callback) {
     const allowedOrigins = [
