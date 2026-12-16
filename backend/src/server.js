@@ -32,7 +32,20 @@ const corsOptions = {
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization'],
   credentials: true
-};app.use(cors(corsOptions));
+};
+app.use(cors({
+
+origin: [
+
+  'http://localhost:5174',
+
+  'https://irms-lilac.vercel.app'
+
+], 
+methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'], 
+allowedHeaders: ['Content-Type', 'Authorization']
+
+}));
 app.use(express.json({ limit: '1mb' }));
 
 app.get('/api/health', (_req, res) => res.json({ status: 'ok', service: 'slot-booking-api' }));
