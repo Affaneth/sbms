@@ -4,7 +4,7 @@ if (!process.env.JWT_SECRET) {
   process.exit(1);
 }
 const express = require('express');
-const cors = require('cors');
+
 const authRoutes = require('./routes/auth');
 const slotRoutes = require('./routes/slots');
 const bookingRoutes = require('./routes/bookings');
